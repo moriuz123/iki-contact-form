@@ -1,0 +1,78 @@
+/* ===========================
+   IKI CONTACT FORM
+=========================== */
+.iki-cf-wrapper {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.iki-cf-alert {
+  padding: 14px 20px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.iki-cf-success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.iki-cf-error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.iki-form-group {
+  margin-bottom: 20px;
+}
+
+.iki-form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.iki-form-group label span {
+  color: #e74c3c;
+}
+
+.iki-form-group input,
+.iki-form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s;
+  background: #fff;
+}
+
+.iki-form-group input:focus,
+.iki-form-group textarea:focus {
+  outline: none;
+  border-color: #0073aa;
+  box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.1);
+}
+
+.iki-btn-submit {
+  width: 100%;
+  padding: 12px;
+  background: #0073aa;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.iki-btn-submit:hover {
+  background: #005177;
+}
